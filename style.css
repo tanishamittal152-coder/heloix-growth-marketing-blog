@@ -94,14 +94,9 @@ header {
     height: 430px;
     margin-top: 45px;
     border-radius: 12px;
-    background-color: #e9eef2;
-    background-image: linear-gradient(
-        135deg,
-        #dce8ef,
-        #b8cbd7
-    );
-    background-size: cover;
-    background-position: center;
+    object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
 /* Article Section */
